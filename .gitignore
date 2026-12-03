@@ -1,0 +1,17 @@
+# ai
+.agent
+
+# c/c++
+build
+
+# ide
+.vscode
+
+# os
+._*
+.DS_Store
+
+# spec
+docs/*
+!docs/contribution
+libs/refs
